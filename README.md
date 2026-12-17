@@ -13,4 +13,3 @@ Portada con todas las asignaturas: https://osmaza17.github.io/material-estudio/
 | Reliability Theory (RT) | https://osmaza17.github.io/material-estudio/rt/ |
 | Stochastic Optimization (SO) | https://osmaza17.github.io/material-estudio/so/ |
 | Decision Aid (DA) | https://osmaza17.github.io/material-estudio/da/ |
-| Generative AI for Risk (GAIR) | https://osmaza17.github.io/material-estudio/gair/ |
